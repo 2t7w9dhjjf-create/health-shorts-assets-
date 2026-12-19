@@ -1,0 +1,11 @@
+# Upload queue (Windsor.ai free plan allows 1 YouTube upload per day)
+
+Account id: 227342. Upload as private with publish_at 19:30 IST, made_for_kids false, category 27.
+
+| # | Status | Publish at (IST) | Title | Video URL |
+|---|--------|------------------|-------|-----------|
+| 1 | uploaded (3vOllwVtQp8) | 2026-12-20 19:30 | BP High Hai? Hypertension Kya Hota Hai | https://assets.vidiq.com/compositions/e473e02a-9c81-476d-ac9e-1f3c10ea1df2/gnpkdr3rupoh5ob4f3yonn1v.mp4 |
+| 2 | pending | 2026-12-21 19:30 | HbA1c Kya Hai? Sugar Report Samjhein | https://assets.vidiq.com/compositions/e473e02a-9c81-476d-ac9e-1f3c10ea1df2/l3p1ifti27axnbi579ixylzo.mp4 |
+| 3 | pending | 2026-12-22 19:30 | Hemoglobin Kam Hai? Anaemia Kya Hota Hai | https://assets.vidiq.com/compositions/e473e02a-9c81-476d-ac9e-1f3c10ea1df2/xgxe6vym1peanveg04dtvmeb.mp4 |
+| 4 | pending | 2026-12-23 19:30 | Cholesterol Kya Hai? LDL vs HDL | https://assets.vidiq.com/compositions/e473e02a-9c81-476d-ac9e-1f3c10ea1df2/yv8s7l1ka8iol9w2gh43pxal.mp4 |
+| 5 | pending | 2026-12-24 19:30 | Thyroid Report Me TSH Ka Matlab | https://assets.vidiq.com/compositions/e473e02a-9c81-476d-ac9e-1f3c10ea1df2/h3c2k4op76s3kj4koqbt9npw.mp4 |

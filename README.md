@@ -1,1 +1,1 @@
-# health-shorts-assets-
+# health-shorts-assets

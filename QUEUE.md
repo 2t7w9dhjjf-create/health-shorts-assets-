@@ -16,6 +16,17 @@ Pack times (IST): 1 Mon Dec 21 19:00, 2 Tue Dec 22 13:30, 3 Wed Dec 23 21:30. Ti
 
 | # | YouTube | Instagram |
 |---|---------|-----------|
-| 1 protein-timing-myth | uploaded (jqZGaI_KA1o), public Dec 21 19:00 | not posted yet (posts instantly) |
+| 1 protein-timing-myth | uploaded (jqZGaI_KA1o), public Dec 21 19:00 | posted Dec 21 (media 17994013146094153), question comment added, pin by hand |
 | 2 walk-after-meals | not uploaded | not posted |
 | 3 sleep-and-hunger | not uploaded | not posted |
+
+## Revised upload order (1 YouTube upload per day, limit resets 13:30 IST)
+
+| Upload day (after 13:30 IST) | Video | Publish at (IST) |
+|------------------------------|-------|------------------|
+| Tue Dec 22 | pack2 walk-after-meals | Dec 22 21:00 |
+| Wed Dec 23 | pack3 sleep-and-hunger | Dec 23 21:30 |
+| Thu Dec 24 | health video 4 cholesterol | Dec 24 19:30 |
+| Fri Dec 25 | health video 5 thyroid | Dec 25 19:30 |
+
+Instagram has no scheduling: post each Reel when the user asks, using the pack captions (pack videos) or the Hinglish captions (health videos).
